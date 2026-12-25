@@ -370,6 +370,55 @@
     .includes{grid-template-columns:1fr}
     h1 .outline{-webkit-text-stroke:1.3px var(--cream)}
   }
+
+  /* ---------- MOBILE FIX (25 Dec 2026) ---------- */
+  html,body{overflow-x:clip;max-width:100%}
+  img,video{max-width:100%}
+  .hero-photo{touch-action:pan-y}
+  @media (max-width:720px){
+    body::after{inset:0}
+    .wrap{padding:0 18px}
+    .nav{padding:8px 14px;gap:6px}
+    .brand{font-size:.72rem;padding:8px 2px;min-height:40px}
+    .clock{padding:2px 0 2px 6px}
+    .clock .mono{display:none}
+    .clock time{font-size:.8rem}
+    nav.main{flex-wrap:wrap;overflow-x:visible;gap:4px}
+    nav.main button{font-size:.6rem;letter-spacing:.08em;padding:10px 9px;min-height:40px}
+    main{padding-top:158px}
+    .hero-eyebrow{gap:8px 14px;font-size:.62rem}
+    h1{font-size:clamp(2.55rem,13vw,3.6rem)}
+    h2{font-size:clamp(1.75rem,8.6vw,2.4rem)}
+    .closing h2{font-size:clamp(2rem,10vw,2.8rem)}
+    .svc-title{font-size:clamp(2rem,11vw,3rem);overflow-wrap:break-word}
+    .big-year{font-size:clamp(3.4rem,18vw,4.8rem)}
+    .hero-sub{font-size:1rem}
+    .hero-cta{gap:12px}
+    .btn-white{flex:1 1 auto;justify-content:center;padding:15px 20px;text-align:center}
+    .link-arrow{padding:14px 2px}
+    .hero-photo{width:min(360px,100%)}
+    .hero-photo .role-pill{left:8px;top:-22px;max-width:calc(100% - 16px);padding:12px 18px;font-size:.95rem;gap:8px}
+    .role-text{min-width:0}
+    .ability-badge{left:12px;font-size:.76rem;padding:7px 13px}
+    .door{min-height:320px}
+    .door .d-title{font-size:1.5rem;margin-left:20px;margin-right:20px}
+    .cert-thumb img{height:auto;max-height:320px;object-fit:contain;background:#fff}
+    .case img{height:auto;aspect-ratio:16/10}
+    .featured{padding:18px}
+    .feat-links{gap:12px}
+    .feat-links .btn-white{flex-basis:100%}
+    .contact-card{padding:18px}
+    .contact-card a{font-size:1rem;overflow-wrap:anywhere}
+    .inc{padding:15px 16px}
+    .lightbox{padding:12px}
+    .case .c-link{min-height:44px}
+    .eyebrow{flex-wrap:wrap}
+  }
+  @media (max-width:400px){
+    main{padding-top:158px}
+    nav.main button{font-size:.58rem;padding:9px 8px}
+    .hero-photo .role-pill{font-size:.86rem;padding:11px 15px}
+  }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     body::after{animation:none}
